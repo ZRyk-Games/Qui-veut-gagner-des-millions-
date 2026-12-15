@@ -1,0 +1,24 @@
+:root {
+  --container: 65%;
+  --main-color: #113;
+  --main-color-hover: #535;
+  --main-color: repeating-linear-gradient(
+    45deg,
+    #1153,
+    #1155 15%,
+    #3375 16%,
+    #5595 16%
+  );
+  --second-color: repeating-linear-gradient(
+    -45deg,
+    #5353,
+    #5355 15%,
+    #7575 16%,
+    #9795 16%
+  );
+  --question-color: black;
+  --them-color: orange;
+  --main-palier: #f337;
+  --second-palier: #ff77;
+  --header: #5359;
+}

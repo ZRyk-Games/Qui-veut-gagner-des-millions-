@@ -1,0 +1,44 @@
+.circuit_item_title {
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  font-size: large;
+  color: var(--them-color);
+  display: flex;
+  text-align: center;
+}
+
+.circuit_item {
+  flex: 1;
+  align-items: center;
+  clip-path: polygon(
+    10px 0,
+    calc(100% - 10px) 0,
+    100% 50%,
+    calc(100% - 10px) 100%,
+    10px 100%,
+    0 50%
+  );
+  background-color: var(--second-palier);
+  justify-content: center;
+  display: flex;
+  &.palier {
+    background-color: var(--main-palier);
+  }
+  &.active {
+    background-color: green;
+  }
+  &:not(:first-child)::after {
+    content: "\00A0€";
+  }
+}
+
+*.mobile > .circuit_item {
+  font-size: medium !important;
+  max-height: 2rem;
+  min-height: 1.5rem;
+  align-self: center;
+  justify-self: center;
+  width: 100%;
+}
