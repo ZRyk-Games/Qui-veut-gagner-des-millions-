@@ -1,0 +1,19 @@
+* {
+  font-family: "QVGDM";
+}
+
+@font-face {
+  font-family: "QVGDM";
+  src: url("../fonts/Conduit\ ITC\ Bold.otf");
+}
+
+
+@font-face {
+  font-family: "QVGDM-Light";
+  src: url("../fonts/ConduitITC-Light.ttf");
+}
+
+@font-face {
+  font-family: "QVGDM-Medium";
+  src: url("../fonts/ConduitITC-Medium.ttf");
+}

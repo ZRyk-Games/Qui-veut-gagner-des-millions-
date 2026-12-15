@@ -1,0 +1,18 @@
+const SCALE = Object.freeze({
+  100: { value: 100, isPalier: false },
+  200: { value: 200, isPalier: false },
+  400: { value: 400, isPalier: false },
+  800: { value: 800, isPalier: false },
+  1_600: { value: 1_600, isPalier: true },
+  3_000: { value: 3_000, isPalier: false },
+  6_000: { value: 6_000, isPalier: false },
+  12_000: { value: 12_000, isPalier: false },
+  24_000: { value: 24_000, isPalier: false },
+  48_000: { value: 48_000, isPalier: true },
+  72_000: { value: 72_000, isPalier: false },
+  96_000: { value: 96_000, isPalier: false },
+  150_000: { value: 150_000, isPalier: false },
+  300_000: { value: 300_000, isPalier: false },
+  600_000: { value: 600_000, isPalier: false },
+  1_000_000: { value: 1_000_000, isPalier: true },
+});

@@ -1,0 +1,42 @@
+body {
+  display: flex;
+  flex-direction: column;
+  width: 100dvw;
+  height: 100dvh;
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  padding: 0;
+  margin: 0;
+  left: 0 !important;
+}
+
+div.main_container {
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+  flex: 1;
+  margin: 0;
+  background: var(--second-color);
+  padding: 0.25rem;
+  &.mobile {
+    width: calc(100% - 0.5rem);
+    flex-direction: column;
+    max-height: 90%;
+    overflow: hidden;
+    justify-content: flex-start;
+    gap: 1rem;
+  }
+}
+
+.score_max {
+  padding: 0 1rem;
+  border-radius: 25px;
+  width: fit-content;
+  background-color: #1c1c1c;
+  color: white;
+  font-size: small;
+}
+*:has(> .score_max) {
+  position: relative;
+}

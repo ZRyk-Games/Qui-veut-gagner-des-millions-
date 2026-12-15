@@ -1,0 +1,77 @@
+body:has(dialog[open]) {
+  filter: blur(80px);
+  animation: blur 0.5s linear 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+@keyframes blur {
+  from {
+    filter: blur(0px);
+  }
+  to {
+    filter: blur(80px);
+  }
+}
+
+dialog {
+  pointer-events: all !important;
+  border-radius: 25px;
+  background: var(--main-color);
+  background-color: white;
+  border: 1px solid;
+  max-width: 80%;
+  min-width: 50%;
+  & > .dialog_title {
+    padding: 0 2rem;
+    text-align: center;
+    background-color: orange !important;
+    background: var(--second-color);
+    clip-path: polygon(
+      10px 0,
+      calc(100% - 10px) 0,
+      100% 50%,
+      calc(100% - 10px) 100%,
+      10px 100%,
+      0 50%
+    );
+  }
+  & > .dialog_body {
+    border-radius: 20px;
+    background-color: whitesmoke;
+    padding: 0.5rem;
+  }
+  & > form {
+    display: flex;
+    width: 100%;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    & > .dialog_confirm,
+    & > .dialog_cancel {
+      cursor: pointer;
+      clip-path: polygon(
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 50%,
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 50%
+      );
+      padding: 0.5rem;
+      border: none;
+      font-size: medium;
+      min-width: 40%;
+      font-family: "QVGDM-Medium";
+    }
+    & > .dialog_confirm {
+      background-color: lightgreen;
+      color: black;
+      &:hover {
+        background-color: green;
+        color: white;
+      }
+    }
+  }
+}
