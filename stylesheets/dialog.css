@@ -1,0 +1,7 @@
+dialog {
+  border-radius: 25px;
+  background: var(--main-color);
+  background-color: white;
+  border: 1px solid;
+  max-width: 80%;
+}

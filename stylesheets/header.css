@@ -1,0 +1,36 @@
+body > header {
+  background: var(--header);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  height: 10vh;
+}
+
+body > header > div {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  clip-path: polygon(
+    10px 0,
+    calc(100% - 10px) 0,
+    100% 50%,
+    calc(100% - 10px) 100%,
+    10px 100%,
+    0 50%
+  );
+  background-color: #000a;
+  padding: 0 1rem;
+}
+
+body > header > div > h1 {
+  text-align: center;
+  color: var(--them-color);
+  text-transform: uppercase;
+  margin: 0;
+  padding: 0.5rem 0;
+}
+
+body.mobile > header > div > h1 {
+  font-size: large;
+}

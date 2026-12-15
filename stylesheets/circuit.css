@@ -1,0 +1,81 @@
+div.container_circuit {
+  padding: 0.5rem;
+  width: calc(100% - 2rem - var(--container));
+  display: flex;
+  background: var(--main-color);
+  background-color: #000a;
+  flex-direction: column;
+  color: white;
+  height: 90%;
+  max-height: 90%;
+  overflow: auto;
+  margin: auto;
+  border-radius: 25px;
+
+  gap: 0.5rem;
+  &.mobile {
+    width: calc(100% - 1rem);
+    height: 50%;
+    margin: 0;
+  }
+}
+
+.circuit_item_title {
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  font-size: large;
+  color: var(--them-color);
+  display: flex;
+  text-align: center;
+}
+
+.circuit_item_montants {
+  flex: 1;
+  height: 90%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  /* overflow: auto; */
+  width: 100%;
+  gap: 0.5rem;
+  &.mobile {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: fit-content;
+    margin: 0;
+  }
+}
+
+.circuit_item {
+  align-items: center;
+  flex: 1;
+  clip-path: polygon(
+    10px 0,
+    calc(100% - 10px) 0,
+    100% 50%,
+    calc(100% - 10px) 100%,
+    10px 100%,
+    0 50%
+  );
+  background-color: var(--second-palier);
+  justify-content: center;
+  display: flex;
+  &.palier {
+    background-color: var(--main-palier);
+  }
+  &.active {
+    background-color: green;
+  }
+  &::after {
+    content: "\00A0€";
+  }
+}
+
+*.mobile > .circuit_item {
+  font-size: medium !important;
+  height: 100%;
+  align-self: center;
+  justify-self: center;
+  width: 100%;
+}
